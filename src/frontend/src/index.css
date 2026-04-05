@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+
+    /* Page background: light gray #F5F7FA → oklch */
+    --background: 0.974 0.005 247;
+
+    /* Foreground: dark #111827 */
+    --foreground: 0.195 0.02 264;
+
+    /* Card: white */
+    --card: 1 0 0;
+    --card-foreground: 0.195 0.02 264;
+
+    /* Popover: white */
+    --popover: 1 0 0;
+    --popover-foreground: 0.195 0.02 264;
+
+    /* Primary: deep navy #1F3B66 */
+    --primary: 0.325 0.085 255;
+    --primary-foreground: 0.985 0 0;
+
+    /* Secondary: light gray */
+    --secondary: 0.955 0.006 247;
+    --secondary-foreground: 0.325 0.085 255;
+
+    /* Muted */
+    --muted: 0.955 0.006 247;
+    --muted-foreground: 0.52 0.015 255;
+
+    /* Accent: brand teal #147E84 */
+    --accent: 0.53 0.105 192;
+    --accent-foreground: 0.985 0 0;
+
+    /* Destructive */
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+
+    /* Border: #E6E9EF */
+    --border: 0.928 0.008 247;
+    --input: 0.928 0.008 247;
+    --ring: 0.53 0.105 192;
+
+    /* Brand teal: #147E84 */
+    --teal: 0.53 0.105 192;
+    --teal-foreground: 0.985 0 0;
+
+    /* Navy: #1F3B66 */
+    --navy: 0.325 0.085 255;
+    --navy-foreground: 0.985 0 0;
+
+    /* Status colors */
+    --status-pending: 0.82 0.12 82;
+    --status-pending-bg: 0.955 0.055 82;
+    --status-review: 0.78 0.085 52;
+    --status-review-bg: 0.955 0.038 52;
+    --status-approved: 0.68 0.1 166;
+    --status-approved-bg: 0.935 0.055 166;
+    --status-paid: 0.62 0.12 192;
+    --status-paid-bg: 0.91 0.055 192;
+
+    /* Charts */
+    --chart-1: 0.53 0.105 192;
+    --chart-2: 0.325 0.085 255;
+    --chart-3: 0.82 0.12 82;
+    --chart-4: 0.68 0.1 166;
+    --chart-5: 0.78 0.085 52;
+
+    /* Sidebar */
+    --sidebar: 0.962 0.007 247;
+    --sidebar-foreground: 0.195 0.02 264;
+    --sidebar-primary: 0.325 0.085 255;
+    --sidebar-primary-foreground: 0.985 0 0;
+    --sidebar-accent: 0.53 0.105 192;
+    --sidebar-accent-foreground: 0.985 0 0;
+    --sidebar-border: 0.91 0.01 247;
+    --sidebar-ring: 0.53 0.105 192;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
